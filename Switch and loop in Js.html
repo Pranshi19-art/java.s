@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<title> methods and loops in js </title>
+<head><strong><h2><mark><i><sup>Methods and Loops </sup><sub>in Js</sub></i></mark></h2></strong> </head>
+<body>
+
+    <p id="num"></p>
+    <p id="date"></p>
+    <p id="round"></p>
+
+    <script>
+        // Random numbers using loop
+        let text = "";
+        for (let i = 0; i < 3; i++) {
+            text = text + Math.floor(Math.random() * 10) + " ";
+        }
+        document.getElementById("num").innerHTML = text;
+
+        // Current date
+        let d = new Date();
+        document.getElementById("date").innerHTML = d;
+
+        // Rounded random number
+        let r = Math.floor(Math.random() * 10);
+        document.getElementById("round").innerHTML = r;
+    </script>
+
+</body>
+
+</html>
